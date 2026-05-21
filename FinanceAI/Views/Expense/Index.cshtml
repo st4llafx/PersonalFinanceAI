@@ -1,0 +1,34 @@
+﻿@model List<FinanceAI.Models.Expense>
+
+<div class="container mt-4">
+
+    <h2>💸 Harcamalar</h2>
+
+    <a href="/Expense/ExportExcel" class="btn btn-success">📊 Excel</a>
+
+    <table class="table table-dark mt-3">
+
+        <thead>
+            <tr>
+                <th>Kategori</th>
+                <th>Tutar</th>
+                <th>Açıklama</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Category</td>
+                    <td>@item.Amount</td>
+                    <td>@item.Description</td>
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+
+</div>

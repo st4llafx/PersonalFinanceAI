@@ -1,0 +1,21 @@
+﻿<div class="container mt-4">
+
+    <h2>🤖 AI Finans Koçu</h2>
+
+    <form method="post" action="/AI/Analyze">
+
+        <textarea name="text" class="form-control mb-2"
+                  placeholder="Harcamalarını yaz..."></textarea>
+
+        <button class="btn btn-primary">Analiz Et</button>
+
+    </form>
+
+    @if (ViewBag.Result != null)
+    {
+        <div class="alert alert-success mt-3">
+            @ViewBag.Result
+        </div>
+    }
+
+</div>

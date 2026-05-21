@@ -1,0 +1,94 @@
+﻿<div class="container mt-4">
+
+    <h2>🧠 Çalışan Kayıt Formu</h2>
+
+    <form id="employeeForm" method="post">
+
+        <!-- AD SOYAD -->
+        <input type="text" id="fullName" class="form-control mb-2" placeholder="Ad Soyad" />
+
+        <!-- E POSTA -->
+        <input type="email" id="email" class="form-control mb-2" placeholder="E-Posta" />
+
+        <!-- TELEFON -->
+        <input type="text" id="phone" class="form-control mb-2" placeholder="Telefon" />
+
+        <!-- ŞİFRE -->
+        <input type="password" id="password" class="form-control mb-2" placeholder="Şifre" />
+
+        <!-- ŞİFRE TEKRAR -->
+        <input type="password" id="confirmPassword" class="form-control mb-2" placeholder="Şifre Tekrar" />
+
+        <!-- DOĞUM TARİHİ -->
+        <input type="date" id="birthDate" class="form-control mb-2" />
+
+        <!-- CİNSİYET -->
+        <select id="gender" class="form-control mb-2">
+            <option value="">Cinsiyet seç</option>
+            <option>Erkek</option>
+            <option>Kadın</option>
+        </select>
+
+        <!-- MEDENİ DURUM -->
+        <select id="marital" class="form-control mb-2">
+            <option value="">Medeni durum</option>
+            <option>Bekar</option>
+            <option>Evli</option>
+        </select>
+
+        <!-- ŞEHİR -->
+        <select id="city" class="form-control mb-2">
+            <option value="">Şehir</option>
+            <option>İstanbul</option>
+            <option>Ankara</option>
+            <option>İzmir</option>
+        </select>
+
+        <!-- DEPARTMAN -->
+        <select id="department" class="form-control mb-2">
+            <option value="">Departman</option>
+            <option>IT</option>
+            <option>İK</option>
+            <option>Finans</option>
+        </select>
+
+        <!-- POZİSYON -->
+        <input type="text" id="position" class="form-control mb-2" placeholder="Pozisyon" />
+
+        <!-- MAAŞ -->
+        <input type="number" id="salary" class="form-control mb-2" placeholder="Maaş" />
+
+        <!-- ÇALIŞMA ŞEKLİ -->
+        <select id="workType" class="form-control mb-2">
+            <option value="">Çalışma şekli</option>
+            <option>Full Time</option>
+            <option>Part Time</option>
+            <option>Remote</option>
+        </select>
+
+        <!-- İŞE GİRİŞ TARİHİ -->
+        <input type="date" id="startDate" class="form-control mb-2" />
+
+        <!-- YETENEKLER -->
+        <label><input type="checkbox" class="skill"> C#</label>
+        <label><input type="checkbox" class="skill"> SQL</label>
+        <label><input type="checkbox" class="skill"> JavaScript</label>
+
+        <br><br>
+
+        <!-- PROFİL FOTO -->
+        <input type="file" id="photo" class="form-control mb-2" />
+
+        <!-- AÇIKLAMA -->
+        <textarea id="desc" maxlength="200" class="form-control mb-2" placeholder="Açıklama"></textarea>
+
+        <!-- BUTONLAR -->
+        <button type="submit" class="btn btn-success">💾 Kaydet</button>
+
+        <button type="button" id="resetBtn" class="btn btn-secondary">
+            🧹 Temizle
+        </button>
+
+    </form>
+
+</div>
